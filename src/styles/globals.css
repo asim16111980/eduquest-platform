@@ -1,0 +1,145 @@
+/**
+ * @file Global styles
+ * @description Tailwind directives and base styles for EduQuest
+ * @module globals
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   CSS Custom Properties (Design Tokens)
+   ============================================ */
+
+:root {
+  /* Primary colors */
+  --color-primary-50: #EEF2FF;
+  --color-primary-500: #6366F1;
+  --color-primary-600: #4F46E5;
+  --color-primary-700: #4338CA;
+  --color-primary-800: #3730A3;
+
+  /* Secondary colors */
+  --color-secondary-500: #F97316;
+  --color-secondary-600: #EA580C;
+
+  /* Semantic colors */
+  --color-success-500: #22C55E;
+  --color-success-600: #16A34A;
+  --color-danger-500: #EF4444;
+  --color-danger-600: #DC2626;
+  --color-warning-500: #F59E0B;
+  --color-warning-600: #D97706;
+
+  /* Typography */
+  --font-display: 'Cairo', sans-serif;
+  --font-body: 'Tajawal', sans-serif;
+  --font-latin: 'Outfit', sans-serif;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900 font-body antialiased;
+    direction: rtl;
+  }
+
+  /* Typography defaults */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold text-neutral-900;
+  }
+
+  h1 { @apply text-4xl lg:text-5xl; }
+  h2 { @apply text-3xl lg:text-4xl; }
+  h3 { @apply text-2xl lg:text-3xl; }
+  h4 { @apply text-xl lg:text-2xl; }
+  h5 { @apply text-lg lg:text-xl; }
+  h6 { @apply text-base lg:text-lg; }
+
+  p {
+    @apply leading-relaxed;
+  }
+
+  /* Links */
+  a {
+    @apply text-primary-600 hover:text-primary-700 transition-colors;
+  }
+
+  /* Focus styles for accessibility */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-primary-500 ring-offset-2;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-primary-100 text-primary-900;
+  }
+}
+
+/* ============================================
+   Component Classes
+   ============================================ */
+
+@layer components {
+  /* Container utilities */
+  .container-custom {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+
+  /* Card base styles */
+  .card-base {
+    @apply bg-white rounded-lg shadow-card p-6;
+  }
+
+  /* Button base styles */
+  .btn-base {
+    @apply inline-flex items-center justify-center font-medium rounded-md transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Input base styles */
+  .input-base {
+    @apply w-full px-4 py-3 rounded-md border border-neutral-300 bg-white text-neutral-900 placeholder-neutral-400 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+
+  /* Arabic text utility */
+  .text-ar {
+    @apply font-body;
+    direction: rtl;
+  }
+
+  /* Latin text utility */
+  .text-latin {
+    @apply font-latin;
+    direction: ltr;
+  }
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+@layer utilities {
+  /* Text balance for better readability */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Arabic numeral styling */
+  .numerals-arabic {
+    font-variant-numeric: arabic-indic;
+  }
+
+  /* Numeral styling for Latin */
+  .numerals-latin {
+    font-variant-numeric: lining-nums;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__close_page",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__list_pages",
+      "Bash(npx playwright-core *)",
+      "mcp__chrome-devtools__emulate",
+      "Bash(rm -rf ~/.cache/chrome-devtools-mcp)",
+      "Bash(rm -rf /d/.cache/chrome-devtools-mcp)",
+      "Bash(wmic process *)",
+      "Bash(taskkill /F /IM chrome.exe)",
+      "Bash(timeout 2)",
+      "Bash(rd /s /q \"C:\\\\Users\\\\tasse\\\\.cache\\\\chrome-devtools-mcp\")",
+      "Bash(rm -rf \"/c/Users/tasse/.cache/chrome-devtools-mcp\")",
+      "Bash(set CHROME_DEVTOOLS_USER_DATA_DIR=\"C:\\\\temp\\\\chrome-eduquest\")",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__click",
+      "mcp__chrome-devtools__list_console_messages",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(git init *)"
+    ]
+  }
+}
